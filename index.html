@@ -1,0 +1,351 @@
+<!--
+ * @Author: yanxiao@dreame.tech
+ * @Date: 2025-12-15 16:43:28
+ * @Description: 
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>深圳趣几何科技有限公司 - 专业3D打印农场</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .hero-bg {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 font-sans text-gray-800">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <i class="fas fa-cube text-blue-600 text-2xl mr-2"></i>
+                <span class="text-xl font-bold text-gray-800">趣几何科技</span>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="text-gray-600 hover:text-blue-600 transition">首页</a>
+                <a href="#services" class="text-gray-600 hover:text-blue-600 transition">核心业务</a>
+                <a href="#solutions" class="text-gray-600 hover:text-blue-600 transition">解决方案</a>
+                <a href="#pricing" class="text-gray-600 hover:text-blue-600 transition">价格体系</a>
+                <a href="#cases" class="text-gray-600 hover:text-blue-600 transition">成功案例</a>
+                <a href="#contact" class="text-gray-600 hover:text-blue-600 transition">联系我们</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden flex items-center">
+                <button id="mobile-menu-button" class="text-gray-600 hover:text-blue-600 focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <a href="#home"
+                class="block py-3 px-6 text-gray-600 hover:bg-gray-100 hover:text-blue-600 transition border-b border-gray-100">首页</a>
+            <a href="#services"
+                class="block py-3 px-6 text-gray-600 hover:bg-gray-100 hover:text-blue-600 transition border-b border-gray-100">核心业务</a>
+            <a href="#solutions"
+                class="block py-3 px-6 text-gray-600 hover:bg-gray-100 hover:text-blue-600 transition border-b border-gray-100">解决方案</a>
+            <a href="#pricing"
+                class="block py-3 px-6 text-gray-600 hover:bg-gray-100 hover:text-blue-600 transition border-b border-gray-100">价格体系</a>
+            <a href="#cases"
+                class="block py-3 px-6 text-gray-600 hover:bg-gray-100 hover:text-blue-600 transition border-b border-gray-100">成功案例</a>
+            <a href="#contact"
+                class="block py-3 px-6 text-gray-600 hover:bg-gray-100 hover:text-blue-600 transition">联系我们</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero-bg h-screen flex items-center justify-center text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">深圳趣几何科技有限公司</h1>
+            <p class="text-xl md:text-2xl mb-8 opacity-90">高速旗舰打印农场 · 稳定可靠 · 优质耗材供应</p>
+            <a href="#contact"
+                class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full transition duration-300">
+                立即咨询
+            </a>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services" class="py-12 md:py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16 text-gray-800">核心业务</h2>
+            <div class="grid md:grid-cols-3 gap-12">
+                <!-- Service 1 -->
+                <div class="text-center p-6 rounded-xl hover:shadow-xl transition duration-300 border border-gray-100">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-tachometer-alt text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">高速旗舰打印农场</h3>
+                    <p class="text-gray-600">采用行业顶尖的高速旗舰打印机集群，确保大批量订单的快速交付，效率提升300%。</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="text-center p-6 rounded-xl hover:shadow-xl transition duration-300 border border-gray-100">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-shield-alt text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">稳定可靠品质</h3>
+                    <p class="text-gray-600">工业级稳定性控制，7x24小时不间断运行，成品良率高达99%，细节还原度极高。</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="text-center p-6 rounded-xl hover:shadow-xl transition duration-300 border border-gray-100">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-fill-drip text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">优质耗材销售</h3>
+                    <p class="text-gray-600">提供PLA、PETG、ABS等多种高性能3D打印耗材，色泽饱满，不堵头，强度高。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section id="solutions" class="py-12 md:py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16 text-gray-800">客户解决方案</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+                    <div class="text-blue-600 text-4xl mb-4"><i class="fas fa-rocket"></i></div>
+                    <h3 class="text-xl font-bold mb-2">快速原型验证</h3>
+                    <p class="text-gray-600">最快24小时交付，帮助研发团队快速验证设计，缩短产品开发周期。</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+                    <div class="text-green-600 text-4xl mb-4"><i class="fas fa-industry"></i></div>
+                    <h3 class="text-xl font-bold mb-2">小批量生产</h3>
+                    <p class="text-gray-600">无需开模，直接打印生产，适合10-1000件的小批量订单，成本更低。</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+                    <div class="text-purple-600 text-4xl mb-4"><i class="fas fa-gift"></i></div>
+                    <h3 class="text-xl font-bold mb-2">个性化礼品定制</h3>
+                    <p class="text-gray-600">支持单件定制，为企业年会、活动伴手礼提供独一无二的创意方案。</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+                    <div class="text-orange-600 text-4xl mb-4"><i class="fas fa-graduation-cap"></i></div>
+                    <h3 class="text-xl font-bold mb-2">教育与科研支持</h3>
+                    <p class="text-gray-600">为高校和科研机构提供高精度模型打印，助力科研成果转化。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-12 md:py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16 text-gray-800">透明加工价格</h2>
+            <div class="flex flex-col md:flex-row justify-center gap-8 max-w-4xl mx-auto">
+                <!-- PLA Pricing -->
+                <div
+                    class="flex-1 bg-blue-50 rounded-2xl p-8 border-2 border-blue-100 hover:border-blue-500 transition relative overflow-hidden">
+                    <div
+                        class="absolute top-0 right-0 bg-blue-500 text-white text-xs font-bold px-3 py-1 rounded-bl-lg">
+                        最受欢迎</div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">PLA (聚乳酸)</h3>
+                    <div class="text-4xl font-bold text-blue-600 mb-2">¥0.25 <span
+                            class="text-lg text-gray-500 font-normal">/克</span></div>
+                    <p class="text-gray-600 mb-6">起步价：¥20.00</p>
+                    <ul class="space-y-3 mb-8 text-gray-700">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> 环保生物降解材料</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> 表面光洁度高</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> 适合展示模型/手办</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> 多色可选</li>
+                    </ul>
+                    <a href="#contact"
+                        class="block text-center bg-blue-600 text-white font-bold py-3 rounded-lg hover:bg-blue-700 transition">立即询价</a>
+                </div>
+
+                <!-- PETG Pricing -->
+                <div
+                    class="flex-1 bg-gray-50 rounded-2xl p-8 border-2 border-gray-100 hover:border-green-500 transition">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">PETG (改性PET)</h3>
+                    <div class="text-4xl font-bold text-green-600 mb-2">¥0.20 <span
+                            class="text-lg text-gray-500 font-normal">/克</span></div>
+                    <p class="text-gray-600 mb-6">起步价：¥20.00</p>
+                    <ul class="space-y-3 mb-8 text-gray-700">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> 耐温耐候性强</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> 结构强度高</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> 适合功能件/结构件</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> 性价比之选</li>
+                    </ul>
+                    <a href="#contact"
+                        class="block text-center bg-gray-800 text-white font-bold py-3 rounded-lg hover:bg-gray-900 transition">立即询价</a>
+                </div>
+            </div>
+            <p class="text-center text-gray-500 mt-8 text-sm">* 价格仅供参考，特殊结构或后处理需求请联系客服报价。</p>
+        </div>
+    </section>
+
+    <!-- Cases Section -->
+    <section id="cases" class="py-12 md:py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16 text-gray-800">成功案例 & 客户好评</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+
+                <!-- Case 1: Badminton -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300">
+                    <!-- Placeholder Image - Replace src with actual image -->
+                    <div class="h-64 bg-gray-200 flex items-center justify-center relative overflow-hidden group">
+                        <img src="badminton.jpg" alt="3D打印羽毛球"
+                            class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black bg-opacity-20 group-hover:bg-opacity-10 transition"></div>
+                    </div>
+                    <div class="p-8">
+                        <div class="flex items-center mb-4">
+                            <span
+                                class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded">运动器材</span>
+                            <div class="flex text-yellow-400 ml-auto">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">3D打印高性能羽毛球</h3>
+                        <p class="text-gray-600 mb-6">利用新型柔性材料打印的羽毛球，解决了传统羽毛球易损坏的痛点，飞行轨迹稳定，耐打度提升5倍。</p>
+                        <div class="border-t pt-4">
+                            <p class="italic text-gray-500">"手感惊人！完全没想到3D打印的羽毛球能这么好用，比传统羽毛球更耐用，大大降低了我们的训练成本。"</p>
+                            <p class="text-right font-bold text-gray-800 mt-2">- 某专业羽毛球俱乐部 教练</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case 2: Tesla Model -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300">
+                    <!-- Placeholder Image - Replace src with actual image -->
+                    <div class="h-64 bg-gray-200 flex items-center justify-center relative overflow-hidden group">
+                        <img src="tesla.jpg" alt="3D打印特斯拉模型"
+                            class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black bg-opacity-20 group-hover:bg-opacity-10 transition"></div>
+                    </div>
+                    <div class="p-8">
+                        <div class="flex items-center mb-4">
+                            <span
+                                class="bg-red-100 text-red-800 text-xs font-semibold px-2.5 py-0.5 rounded">汽车模型</span>
+                            <div class="flex text-yellow-400 ml-auto">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">特斯拉 Model 3 精细模型</h3>
+                        <p class="text-gray-600 mb-6">高精度还原真车细节，表面光滑无层纹，配合后期专业涂装，完美复刻了特斯拉的科技质感。</p>
+                        <div class="border-t pt-4">
+                            <p class="italic text-gray-500">"细节完美，表面处理得非常光滑，完全看不出是打印件。作为车友会的礼物非常受欢迎！"</p>
+                            <p class="text-right font-bold text-gray-800 mt-2">- 特斯拉车友会 负责人</p>
+                        </div>
+                    </div>
+                    <!-- Gallery Section -->
+                    <section id="gallery" class="py-12 md:py-20 bg-white">
+                </div>
+            </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16 text-gray-800">精选样品展示</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="aspect-square bg-gray-200 rounded-lg overflow-hidden relative group">
+                    <img src="demo1.jpg" alt="Sample 1"
+                        class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition flex items-center justify-center">
+                        <span class="text-white opacity-0 group-hover:opacity-100 font-bold">工业零件</span>
+                    </div>
+                </div>
+                <div class="aspect-square bg-gray-200 rounded-lg overflow-hidden relative group">
+                    <img src="demo2.jpg" alt="Sample 2"
+                        class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition flex items-center justify-center">
+                        <span class="text-white opacity-0 group-hover:opacity-100 font-bold">艺术摆件</span>
+                    </div>
+                </div>
+                <div class="aspect-square bg-gray-200 rounded-lg overflow-hidden relative group">
+                    <img src="demo3.jpg" alt="Sample 3"
+                        class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition flex items-center justify-center">
+                        <span class="text-white opacity-0 group-hover:opacity-100 font-bold">建筑模型</span>
+                    </div>
+                </div>
+                <div class="aspect-square bg-gray-200 rounded-lg overflow-hidden relative group">
+                    <img src="demo4.jpg" alt="Sample 4"
+                        class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition flex items-center justify-center">
+                        <span class="text-white opacity-0 group-hover:opacity-100 font-bold">医疗辅具</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-12 md:py-20 bg-blue-600 text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-8">准备好开始您的3D打印之旅了吗？</h2>
+            <p class="text-xl mb-12 opacity-90">无论是批量生产还是个性化定制，趣几何科技都是您最可靠的伙伴。</p>
+            <div class="flex flex-col md:flex-row justify-center gap-8">
+                <div class="bg-white text-blue-600 p-6 rounded-lg shadow-lg w-full md:w-64">
+                    <i class="fas fa-phone-alt text-3xl mb-4"></i>
+                    <h3 class="font-bold text-lg mb-2">电话咨询</h3>
+                    <p>185-0089-2154</p>
+                </div>
+                <div class="bg-white text-blue-600 p-6 rounded-lg shadow-lg w-full md:w-64">
+                    <i class="fas fa-envelope text-3xl mb-4"></i>
+                    <h3 class="font-bold text-lg mb-2">邮件联系</h3>
+                    <p>yanxiao@funnygeo.com</p>
+                </div>
+                <div class="bg-white text-blue-600 p-6 rounded-lg shadow-lg w-full md:w-64">
+                    <i class="fas fa-map-marker-alt text-3xl mb-4"></i>
+                    <h3 class="font-bold text-lg mb-2">公司地址</h3>
+                    <p>深圳市龙华区民乐新村</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-400 py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 深圳趣几何科技有限公司 版权所有</p>
+        </div>
+    </footer>
+
+    <script>
+        const btn = document.getElementById('mobile-menu-button');
+        const menu = document.getElementById('mobile-menu');
+
+        // Toggle menu on button click
+        btn.addEventListener('click', (e) => {
+            e.stopPropagation(); // Prevent click from bubbling to document
+            menu.classList.toggle('hidden');
+        });
+
+        // Close menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!menu.classList.contains('hidden') && !menu.contains(e.target) && !btn.contains(e.target)) {
+                menu.classList.add('hidden');
+            }
+        });
+
+        // Close menu when a link is clicked (optional but recommended for UX)
+        menu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+
+</body>
+
+</html>
